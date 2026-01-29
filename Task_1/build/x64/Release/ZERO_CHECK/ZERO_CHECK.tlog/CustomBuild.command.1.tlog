@@ -1,0 +1,10 @@
+^C:\USERS\LEGION\DOCUMENTS\553503\OAIP\LR8\TASK_1\BUILD\CMAKEFILES\E68F08420CEEBEF0C7A1B7BE0B4FC555\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\cmake-4.2.0-rc2-windows-x86_64\bin\cmake.exe" -SC:/Users/Legion/Documents/553503/OAiP/LR8/Task_1 -BC:/Users/Legion/Documents/553503/OAiP/LR8/Task_1/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Legion/Documents/553503/OAiP/LR8/Task_1/build/AbiturientProgram.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
